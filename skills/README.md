@@ -1,5 +1,7 @@
 # Skills Index
 
+[中文 Skill 索引](README.zh-CN.md)
+
 Each directly installable skill is kept in its own folder. Copy the folder that contains `SKILL.md` into your Codex skills directory.
 
 ## Directly Installable Top-Level Skills

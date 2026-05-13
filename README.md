@@ -1,5 +1,7 @@
 # Codex Research Skills
 
+[中文使用说明](README.zh-CN.md) | [Skills 中文索引](skills/README.zh-CN.md)
+
 A curated collection of Codex skills and Chinese research prompt templates for academic reading, literature search, paper writing, presentation generation, figure preparation, and research workflow management.
 
 The repository is organized so that each skill lives in its own folder under `skills/`. A directly installable skill folder contains a `SKILL.md` file.
